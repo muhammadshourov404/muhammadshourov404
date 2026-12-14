@@ -78,7 +78,7 @@ class Vampire:
 ### `Latest Repositories`
 
 <!-- PINNED_REPOS_START -->
-> 🤖 *Auto-synced — 2026-12-14 02:59 UTC*
+> 🤖 *Auto-synced — 2026-12-14 23:59 UTC*
 
 <table><tr>
 <td width="50%" valign="top">
@@ -106,9 +106,9 @@ VS-Encrypt-Elite is a professional-grade Any Source code (.py/.sh/.txt.html/.js/
 </tr><tr>
 <td width="50%" valign="top">
 
-**[BookCraft](https://github.com/muhammadshourov404/BookCraft)**
+**[nurapp](https://github.com/muhammadshourov404/nurapp)**
 
-No description.
+🕌 Islamic App - নামাজ, কোরআন, দোয়া। 
 
 ![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
@@ -117,36 +117,36 @@ No description.
 </td>
 <td width="50%" valign="top">
 
-**[compressx](https://github.com/muhammadshourov404/compressx)**
+**[The-wifi-master](https://github.com/muhammadshourov404/The-wifi-master)**
 
-No description.
+Network & WiFi Security Analyzer. 
 
 ![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
-![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
+![Lang](https://img.shields.io/badge/Lang-Python-ffffff?style=flat-square&labelColor=0d1117)
 
 </td>
 </tr><tr>
 <td width="50%" valign="top">
 
-**[darktales](https://github.com/muhammadshourov404/darktales)**
+**[v-audit](https://github.com/muhammadshourov404/v-audit)**
 
-No description.
+ Website Security & Header Auditor. 
 
 ![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
-![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
+![Lang](https://img.shields.io/badge/Lang-Python-ffffff?style=flat-square&labelColor=0d1117)
 
 </td>
 <td width="50%" valign="top">
 
-**[Finora](https://github.com/muhammadshourov404/Finora)**
+**[v-scan](https://github.com/muhammadshourov404/v-scan)**
 
-No description.
+Multi-threaded Port Scanner & Banner Grabber. 
 
 ![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
-![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
+![Lang](https://img.shields.io/badge/Lang-Python-ffffff?style=flat-square&labelColor=0d1117)
 
 </td>
 </tr></table>
