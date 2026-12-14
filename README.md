@@ -78,7 +78,7 @@ class Vampire:
 ### `Latest Repositories`
 
 <!-- PINNED_REPOS_START -->
-> 🤖 *Auto-synced — 2026-12-13 10:58 UTC*
+> 🤖 *Auto-synced — 2026-12-14 02:59 UTC*
 
 <table><tr>
 <td width="50%" valign="top">
@@ -106,22 +106,22 @@ VS-Encrypt-Elite is a professional-grade Any Source code (.py/.sh/.txt.html/.js/
 </tr><tr>
 <td width="50%" valign="top">
 
-**[v-scan](https://github.com/muhammadshourov404/v-scan)**
-
-Multi-threaded Port Scanner & Banner Grabber. 
-
-![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
-![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
-![Lang](https://img.shields.io/badge/Lang-Python-ffffff?style=flat-square&labelColor=0d1117)
-
-</td>
-<td width="50%" valign="top">
-
 **[BookCraft](https://github.com/muhammadshourov404/BookCraft)**
 
 No description.
 
-![Stars](https://img.shields.io/badge/⭐-0-00ff41?style=flat-square&labelColor=0d1117)
+![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
+![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
+![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
+
+</td>
+<td width="50%" valign="top">
+
+**[compressx](https://github.com/muhammadshourov404/compressx)**
+
+No description.
+
+![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
 ![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
 
@@ -129,22 +129,22 @@ No description.
 </tr><tr>
 <td width="50%" valign="top">
 
-**[compressx](https://github.com/muhammadshourov404/compressx)**
+**[darktales](https://github.com/muhammadshourov404/darktales)**
 
 No description.
 
-![Stars](https://img.shields.io/badge/⭐-0-00ff41?style=flat-square&labelColor=0d1117)
+![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
 ![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
 
 </td>
 <td width="50%" valign="top">
 
-**[darktales](https://github.com/muhammadshourov404/darktales)**
+**[Finora](https://github.com/muhammadshourov404/Finora)**
 
 No description.
 
-![Stars](https://img.shields.io/badge/⭐-0-00ff41?style=flat-square&labelColor=0d1117)
+![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
 ![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
 
