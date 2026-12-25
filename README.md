@@ -78,7 +78,7 @@ class Vampire:
 ### `Latest Repositories`
 
 <!-- PINNED_REPOS_START -->
-> 🤖 *Auto-synced — 2026-12-25 03:59 UTC*
+> 🤖 *Auto-synced — 2026-12-25 12:52 UTC*
 
 <table><tr>
 <td width="50%" valign="top">
@@ -106,6 +106,17 @@ VS-Encrypt-Elite is a professional-grade Any Source code (.py/.sh/.txt.html/.js/
 </tr><tr>
 <td width="50%" valign="top">
 
+**[CipherPad](https://github.com/muhammadshourov404/CipherPad)**
+
+Free Online Utility App – Fast, Secure & Easy to Use.
+
+![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
+![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
+![Lang](https://img.shields.io/badge/Lang-Kotlin-ffffff?style=flat-square&labelColor=0d1117)
+
+</td>
+<td width="50%" valign="top">
+
 **[nurapp](https://github.com/muhammadshourov404/nurapp)**
 
 🕌 Islamic App - নামাজ, কোরআন, দোয়া। 
@@ -115,6 +126,7 @@ VS-Encrypt-Elite is a professional-grade Any Source code (.py/.sh/.txt.html/.js/
 ![Lang](https://img.shields.io/badge/Lang-JavaScript-ffffff?style=flat-square&labelColor=0d1117)
 
 </td>
+</tr><tr>
 <td width="50%" valign="top">
 
 **[The-wifi-master](https://github.com/muhammadshourov404/The-wifi-master)**
@@ -126,23 +138,11 @@ Network & WiFi Security Analyzer.
 ![Lang](https://img.shields.io/badge/Lang-Python-ffffff?style=flat-square&labelColor=0d1117)
 
 </td>
-</tr><tr>
 <td width="50%" valign="top">
 
 **[v-audit](https://github.com/muhammadshourov404/v-audit)**
 
  Website Security & Header Auditor. 
-
-![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
-![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
-![Lang](https://img.shields.io/badge/Lang-Python-ffffff?style=flat-square&labelColor=0d1117)
-
-</td>
-<td width="50%" valign="top">
-
-**[v-scan](https://github.com/muhammadshourov404/v-scan)**
-
-Multi-threaded Port Scanner & Banner Grabber. 
 
 ![Stars](https://img.shields.io/badge/⭐-1-00ff41?style=flat-square&labelColor=0d1117)
 ![Forks](https://img.shields.io/badge/🍴-0-00bfff?style=flat-square&labelColor=0d1117)
